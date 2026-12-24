@@ -3,7 +3,7 @@ spring:
   application:
     name: orderflow
   datasource:
-    url: ${DB_URL:jdbc:postgresql://localhost:5432/orderflow}
+    url: ${DB_URL:jdbc:postgresql://localhost:5433/orderflow}
     username: ${DB_USER:orderflow}
     password: ${DB_PASSWORD:orderflow}
     hikari:
