@@ -1,0 +1,24 @@
+<main>
+  <h1>Ping status</h1>
+
+  @if (loading()) {
+    <p role="status">Loading ping status...</p>
+  }
+
+  @if (errorMessage(); as message) {
+    <p role="alert">{{ message }}</p>
+  }
+
+  @if (ping(); as response) {
+    <dl>
+      <div>
+        <dt>Status</dt>
+        <dd>{{ response.status }}</dd>
+      </div>
+      <div>
+        <dt>Time</dt>
+        <dd>{{ response.time }}</dd>
+      </div>
+    </dl>
+  }
+</main>
